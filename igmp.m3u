@@ -407,9 +407,6 @@ rtsp://183.59.168.166/PLTV/88888905/224/3221229717/10000100000000060000000008643
 #EXTINF:-1 tvg-id="广州南国都市4K" tvg-name="广州南国都市4K" tvg-logo="http://192.168.100.1:8080/logo/广州南国都市4K.png" group-title="4K超高清",广州南国都市4K
 http://192.168.100.1:4022/rtp/239.253.43.99:5146
 
-#EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="http://192.168.100.1:8080/logo/深圳卫视4K.png" group-title="4K超高清",深圳卫视4K
-rtsp://183.59.168.166/PLTV/88888905/224/3221230273/805916568.smil?accountinfo=~~V2.0~rEiaiT_B_n_zI7NV3LXWiA~S2MWai4HXFTWq0ri_DBp0aAASHAzLC_Q572PubPnyGSr590c6tp6RNTZp03TLXRLrDoZK68LXpBwLNKmbLXDmjQTPrPSNczBjchHexguCRo%3D%3D%3A20230101235235%2CEND&GuardEncType=2
-
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" tvg-logo="http://192.168.100.1:8080/logo/北京卫视4K.png" group-title="4K超高清",北京卫视4K
 rtsp://183.59.168.166/PLTV/88888905/224/3221230293/780169344.smil?accountinfo=~~V2.0~pBGA8EWG-QONklWo4xX7iQ~S2MWai4HXFTWq0ri_DBp0aAASHAzLC_Q572PubPnyGSr590c6tp6RNTZp03TLXRLrDoZK68LXpBwLNKmbLXDmjQTPrPSNczBjchHexguCRo%3D%3D%3A20230101235235%2CEND&GuardEncType=2
 
